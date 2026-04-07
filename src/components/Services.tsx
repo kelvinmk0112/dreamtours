@@ -150,7 +150,7 @@ export default function Services() {
           />
           <div className="relative z-10 grid md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-white/10">
             {[
-              { icon: "🌍", label: "Global Network", value: "80+ Countries" },
+              { icon: "🇰🇪", label: "Kenya Specialists", value: "Kenya" },
               { icon: "🏆", label: "Award Winning", value: "15 Industry Awards" },
               { icon: "💳", label: "Easy Booking", value: "Flexible Payment" },
               { icon: "🔒", label: "Secure & Trusted", value: "100% Guaranteed" },
